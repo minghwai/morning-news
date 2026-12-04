@@ -1,9 +1,249 @@
 {
  "date": "2026-12-04",
  "keyword": "한국전력공사",
- "updated_at": "2026-12-04T07:02:35+09:00",
- "count": 5,
+ "updated_at": "2026-12-04T20:29:31+09:00",
+ "count": 35,
  "articles": [
+  {
+   "title": "[산업 콕!] 전력 따라 움직이는 AI...동해안이 뜨는 이유",
+   "press": "00news.co.kr",
+   "url": "http://www.00news.co.kr/news/articleView.html?idxno=108641",
+   "naver": "http://www.00news.co.kr/news/articleView.html?idxno=108641",
+   "at": "2026-12-04T19:00+09:00",
+   "summary": "기후에너지환경부와 한국전력공사가 8월 공개한 '산업용 지역 전기요금제' 설계안도 동해안에 유리한 쪽으로 짜였다. 전국을 4개 광역권으로 나눠 산업용 요금에 지역별 조정요금을 적용하는 방식으로 강원이 속한..."
+  },
+  {
+   "title": "이디엠가젯, CES 2027서 AI 데이터센터 에너지 최적화 플랫폼 'Zephyr' 선보...",
+   "press": "kr.aving.net",
+   "url": "https://kr.aving.net/news/articleView.html?idxno=1817647",
+   "naver": "https://kr.aving.net/news/articleView.html?idxno=1817647",
+   "at": "2026-12-04T18:36+09:00",
+   "summary": "2026년 한국전력공사 기후테크 에너지 아이디어 창업경진대회에서 최우수상을 받았으며, 스마트팜·제조공장 디지털 트윈·분산 전력자원 통합 관리 등으로 적용 분야를 넓히고 있다. 이디엠가젯은 미국을..."
+  },
+  {
+   "title": "호남 반도체산단, 2029년 첫 가동 목표..전력·용수 확보가 관건",
+   "press": "4th.kr",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123467",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2123467",
+   "at": "2026-12-04T18:26+09:00",
+   "summary": "기후에너지환경부와 전남광주시, 한국전력공사(한전), 삼성전자, SK하이닉스는 8월 12일 호남권 반도체산단 전력 공급 업무협약을 맺었다. 신장성~신광주 송전선로에서 분기한 선로를 산업단지까지 연결하고 산단에..."
+  },
+  {
+   "title": "동해시 \"녹색 생활 실천 문화 확산\"…탄소중립포인트제 운영",
+   "press": "newspim.com",
+   "url": "https://www.newspim.com/news/view/20261204001116",
+   "naver": "https://www.newspim.com/news/view/20261204001116",
+   "at": "2026-12-04T18:21+09:00",
+   "summary": "에너지 분야는 연 2회 인센티브를 주는 제도로 전기 및 가스 부문은 2027년 실적 정산 후 2028년부터 한국전력공사와 가스공사 사업과 통합 운영될 예정이다. 따라서 현재 신규 신청은 받지 않는다. 자동차 분야의 경우..."
+  },
+  {
+   "title": "AI 시대 에너지 영재 키운다…켄텍, 10일 교육 포럼 개최",
+   "press": "아시아경제",
+   "url": "https://view.asiae.co.kr/article/2026120415131251928",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005852285?sid=102",
+   "at": "2026-12-04T18:18+09:00",
+   "summary": "켄텍은 나주시, 한국전력공사와 공동으로 오는 10일 켄텍 대강당에서 'AI 시대, 에너지영재교육의 미래를 묻다: 에너지 특화 영재교육의 철학과 실행 과제'를 주제로 에너지영재교육 포럼을 개최한다고 4일 밝혔다. 켄텍..."
+  },
+  {
+   "title": "충북보과대, 제주서 미래 에너지산업 현장교육…첨단기술 인재 양성",
+   "press": "ccreview.co.kr",
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=364505",
+   "naver": "https://www.ccreview.co.kr/news/articleView.html?idxno=364505",
+   "at": "2026-12-04T18:12+09:00",
+   "summary": "풍력발전부터 에너지저장장치까지…현장 중심 교육 학생들은 SK이터닉스 가시리 풍력발전소와 제주에너지누리마당, 한국전력공사 동제주 초고압직류송전(HVDC) 변환소 등을 방문해 전력의 생산과 저장, 변환, 송전에..."
+  },
+  {
+   "title": "또다시 부는 송전탑 위기··· 당진시 석 달간 뭘 했나",
+   "press": "djtimes.co.kr",
+   "url": "http://www.djtimes.co.kr/news/articleView.html?idxno=114511",
+   "naver": "http://www.djtimes.co.kr/news/articleView.html?idxno=114511",
+   "at": "2026-12-04T18:06+09:00",
+   "summary": "합덕·우강 지날 가능성 높아 한국전력공사가 추진하는 '345kV 신청양~고덕3 송전선로 건설사업'은 신설 신청양개폐소에서 경기도 평택 고덕3변전소까지 34만5000V의 초고압 송전선로를 건설하는 사업이다. 오는 2033년 12월..."
+  },
+  {
+   "title": "전기산업진흥회, 2026 전기산업의 날··· 대한민국 전기산업 대상 등 ...",
+   "press": "epj.co.kr",
+   "url": "http://www.epj.co.kr/news/articleView.html?idxno=39952",
+   "naver": "http://www.epj.co.kr/news/articleView.html?idxno=39952",
+   "at": "2026-12-04T17:44+09:00",
+   "summary": "이밖에도 진영수 선도전기 상무 등 14명이 산업통상부 장관 표창을, 김병한 이피이 이사 등 7명은 중소벤처기업부 장관 표창, 송운식 우담기술 이사 등 5명은 한국전력공사 사장 표창을 수상했다. 유공자 포상에 이어..."
+  },
+  {
+   "title": "전기산업진흥회 '2026 전기산업의 날' 기념식 개최",
+   "press": "투데이에너지",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306548",
+   "naver": "https://www.todayenergy.kr/news/articleView.html?idxno=306548",
+   "at": "2026-12-04T17:36+09:00",
+   "summary": "한국전기산업진흥회(회장 이상호)는 4일 엘타워 그레이스홀에서 백혜련 국회의원, 정진욱 국회의원, 산업통상부 이민우 실장, 한국전력공사 정치교 안전&영업배전 부사장 등 전기계 산·학·연 관계자 200여 명이 참석한..."
+  },
+  {
+   "title": "[LS ELECTRIC 리스크] 한전 입찰 법정 공방… 대형 수주사업 곳곳 변수",
+   "press": "newsclaim.co.kr",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085555",
+   "naver": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085555",
+   "at": "2026-12-04T17:14+09:00",
+   "summary": "한국전력공사(한전) 발주 가스절연개폐장치(GIS) 구매입찰과 관련해 공정거래위원회의 과징금 부과처분과 한전의 입찰참가자격 제한처분에 대해 각각 취소소송을 냈으며 한전으로부터 손해배상 청구소송도..."
+  },
+  {
+   "title": "[박윤옥 논설위원] 에너지 예산 2배, 돈보다 설계가 먼저다",
+   "press": "ilyoseoul.co.kr",
+   "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525965",
+   "naver": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525965",
+   "at": "2026-12-04T17:14+09:00",
+   "summary": "정부는 첨단산업에 전기와 산업용수를 제때 공급하기 위해 한국전력공사에 5000억 원, 한국수자원공사에 2500억 원, 모두 7500억 원을 출자한다. 송전 단계에 에너지저장장치(ESS)를 설치하는 데에도 5724억 원을 새로 쓴다...."
+  },
+  {
+   "title": "엑셈, 한국전력공사와 MDMS 수용기반 확대 사업 단일계약…매출 11.78% 규...",
+   "press": "topstarnews.net",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16293385",
+   "naver": "https://www.topstarnews.net/news/articleView.html?idxno=16293385",
+   "at": "2026-12-04T16:46+09:00",
+   "summary": "엑셈(205100)이 한국전력공사와 단일판매·공급계약을 체결했다. 계약금액은 5,625,774,000원으로, 회사의 최근 매출액 47,763,052,042원 대비 11.78% 규모다. 4일 한국거래소 공시에 따르면 이번 계약은 'MDMS 수용기반 확대..."
+  },
+  {
+   "title": "기후예산 규모 늘었다지만, 생태계 분야는 '역주행'",
+   "press": "newspenguin.com",
+   "url": "https://www.newspenguin.com/news/articleView.html?idxno=22531",
+   "naver": "https://www.newspenguin.com/news/articleView.html?idxno=22531",
+   "at": "2026-12-04T16:16+09:00",
+   "summary": "송전단 에너지저장장치(ESS) 구축 5724억 원, 한국전력공사 출자 5000억 원, 전기요금 복지·특례 지원 3500억 원, 한국수자원공사 출자 2500억 원이 모두 새로 편성됐다. 호남권 반도체 산업단지 용수 공급에도 1215억 원이..."
+  },
+  {
+   "title": "충북보건과학대 부트캠프사업단, 제주 에너지 산업현장 견학",
+   "press": "inews24.com",
+   "url": "http://www.inews24.com/view/2034022",
+   "naver": "https://n.news.naver.com/mnews/article/031/0001081327?sid=102",
+   "at": "2026-12-04T15:59+09:00",
+   "summary": "이 기간 학생들은 SK이터닉스 가시리 풍력발전소와 제주에너지누리마당, 한국전력공사 동제주 HVDC 변환소를 방문해 풍력·태양광 발전 원리와 에너지저장장치(ESS), 초고압직류송전(HVDC) 기술을 학습했다. 특히 동제주..."
+  },
+  {
+   "title": "'2026 전기산업의 날' 성료...'은탑산업훈장'에 정현 가온전선 대표, '대...",
+   "press": "전기신문",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375701",
+   "naver": "https://www.electimes.com/news/articleView.html?idxno=375701",
+   "at": "2026-12-04T15:58+09:00",
+   "summary": "산업통상부와 한국전기산업진흥회는 4일 서울 양재 엘타워에서 이민우 산업부 산업성장실장, 이상호 한국전기산업진흥회 회장, 정진욱·백혜련 의원, 정치교 한국전력공사 부사장 등 업계 관계자 200여 명이 참석한..."
+  },
+  {
+   "title": "SK이노 정승일 큰 폭 쇄신으로 장악력 더 세게, 리밸런싱 잔여 과제 조기...",
+   "press": "businesspost.co.kr",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453731",
+   "naver": "https://www.businesspost.co.kr/BP?command=article_view&num=453731",
+   "at": "2026-12-04T15:52+09:00",
+   "summary": "정 총괄사장은 한국가스공사 사장과 산업통상자원부 차관, 한국전력공사 사장 등을 거쳐 올해 초 SK하이닉스 고문으로 영입되며 SK그룹과 연을 맺었다. 이후 6월 그룹 지주사 SK㈜ 미래성장담당 사장에 오른 뒤 4개월..."
+  },
+  {
+   "title": "[신간] 전기전쟁",
+   "press": "에너지경제",
+   "url": "https://www.ekn.kr/web/view.php?key=20261204023409006",
+   "naver": "https://www.ekn.kr/web/view.php?key=20261204023409006",
+   "at": "2026-12-04T15:52+09:00",
+   "summary": "저자인 김선교 기후에너지환경부 장관정책보좌관은 서울대에서 전기공학 석·박사 학위를 받고 한국전력공사 경제경영연구원과 한국과학기술기획평가원(KISTEP)에서 전력산업과 국가 에너지 정책을 연구했다...."
+  },
+  {
+   "title": "[입찰 정보] 12월 4일자",
+   "press": "투데이에너지",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306525",
+   "naver": "https://www.todayenergy.kr/news/articleView.html?idxno=306525",
+   "at": "2026-12-04T15:40+09:00",
+   "summary": "6 MWe 가스엔진 열병합발전(CHP) 사업 본 타당성조사 발주처: 한국해외인프라도시개발지원공사 마감일: 2026/12/15 10:00 ◆ 154kV변압기부품(부싱,콘덴서형,RIP) 3대 – 왜관S/S 발주처: 한국전력공사 마감일..."
+  },
+  {
+   "title": "\"민생·재정·관광 세 마리 토끼 잡겠다\"…정성주 김제시장, 시정질문에...",
+   "press": "pressian.com",
+   "url": "https://www.pressian.com/pages/articles/2026120409504761560?utm_source=naver&utm_medium=search",
+   "naver": "https://n.news.naver.com/mnews/article/002/0002468991?sid=102",
+   "at": "2026-12-04T15:30+09:00",
+   "summary": "시는 중·대형 객실 확충과 기존 기반시설의 효율적 활용 운영수지 개선에 역량을 집중하며 송전선로 문제 역시 한국전력공사와 지속 협의해 나갈 예정이다. 더 나아가 모악산 금산사 금평저수지 등 주변 명소와 금구..."
+  },
+  {
+   "title": "K전력기기 '역대급 호황'···다음 승부처는 직류배전·친환경 기기",
+   "press": "enewstoday.co.kr",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500864",
+   "naver": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500864",
+   "at": "2026-12-04T15:17+09:00",
+   "summary": "책임연구원·이주익 신성산전 대표이사 국무총리표창 등이 수여됐다. 전기산업 경쟁력 강화와 기술개발에 기여한 유공자들에게는 산업통상부·중소벤처기업부 장관표창과 한국전력공사 사장표창도 돌아갔다."
+  },
+  {
+   "title": "[분양공고 톺아보기] '세종스마트시티 엘 수자인' 2191가구…남측엔 데...",
+   "press": "newskr.kr",
+   "url": "http://www.newskr.kr/news/articleView.html?idxno=108567",
+   "naver": "http://www.newskr.kr/news/articleView.html?idxno=108567",
+   "at": "2026-12-04T15:04+09:00",
+   "summary": "송전선로 철거·지중화와 CT철탑 설치는 한국전력공사와 LH 등 관계기관이 시행한다. 공고문은 이 사업이 사업주체와 시공사의 직접 시행 범위에 포함되지 않는다고 밝혔다. 시설의 최종 위치와 높이, 공사 기간..."
+  },
+  {
+   "title": "가온전선 첫 은탑·일진전기 대상···K-전력, 2027 대도약 선포",
+   "press": "newsfreezone.co.kr",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722926",
+   "naver": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722926",
+   "at": "2026-12-04T14:38+09:00",
+   "summary": "이날 행사에는 이상호 회장을 비롯해 이민우 산업통상부 산업성장실장, 정치교 한국전력공사 부사장, 노용호 대한전기산업연합회 상근부회장, 박종배 대한전기학회장 등 업계·정부·학계 관계자 250여 명이 참석했다...."
+  },
+  {
+   "title": "재계, 연말인사 마무리… 수장은 지키고 '재무통' 전면에",
+   "press": "asiatime.co.kr",
+   "url": "https://www.asiatime.co.kr/article/20261204500243",
+   "naver": "https://www.asiatime.co.kr/article/20261204500243",
+   "at": "2026-12-04T14:22+09:00",
+   "summary": "총괄사장에는 산업통상자원부 차관과 한국전력공사 사장을 지낸 정승일 사장을 선임해 전력사업 전환을 맡겼다. SK하이닉스는 사장급 미주총괄 조직을 새로 만들어 빅테크 고객 대응을 강화했다. 지주사 SK㈜는..."
+  },
+  {
+   "title": "충북보건과학대 부트캠프사업단, 제주서 신재생에너지 현장 견학",
+   "press": "gukjenews.com",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772517",
+   "naver": "https://www.gukjenews.com/news/articleView.html?idxno=3772517",
+   "at": "2026-12-04T14:16+09:00",
+   "summary": "방문지는 한국전력공사 동제주 HVDC 변환소, SK이터닉스 가시리 풍력발전소, 제주에너지누리마당이었다. 학생들은 시설별 운영체계와 기술을 접하며 전력이 생산·저장되고 변환·송전되는 과정을 배웠다. 동제주 HVDC..."
+  },
+  {
+   "title": "충북보건과학대, 신재생에너지·첨단 전력 인프라 기술 이해도 높였다",
+   "press": "dhnews.co.kr",
+   "url": "https://dhnews.co.kr/news/view/1065589588682801",
+   "naver": "https://dhnews.co.kr/news/view/1065589588682801",
+   "at": "2026-12-04T14:16+09:00",
+   "summary": "학생들은 SK이터닉스 가시리 풍력발전소, 제주에너지누리마당, 한국전력공사 동제주 HVDC 변환소 등 주요 에너지 관련 시설을 방문해 전력 생산부터 저장, 변환, 송전에 이르는 에너지 산업 전반의 기술과 운영체계를..."
+  },
+  {
+   "title": "동해시, 탄소중립 실천 시민에게 총 1641만원 지급",
+   "press": "asiatoday.co.kr",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001775",
+   "naver": "https://www.asiatoday.co.kr/kn/view.php?key=20261204010001775",
+   "at": "2026-12-04T14:12+09:00",
+   "summary": "전기·가스 부문은 2027년 실적 정산을 마친 뒤 2028년부터 한국전력공사와 한국가스공사의 관련 사업과 통합 운영할 예정이다. 이에 따라 현재 에너지 분야 신규 신청은 받지 않는다.자동차 분야에서는 올해 신청자..."
+  },
+  {
+   "title": "김제시, 농촌·재정·관광 현안 해법 찾는다",
+   "press": "jeollailbo.com",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=818768",
+   "naver": "http://www.jeollailbo.com/news/articleView.html?idxno=818768",
+   "at": "2026-12-04T14:10+09:00",
+   "summary": "시는 약 86억원 규모의 2단계 사업으로 중·대형 객실 확충을 검토하며, 송전선로 문제는 한국전력공사와 협의해 대안을 찾는다. 모악산과 금산사, 금평저수지, 민간 숙박시설, 원평시장, 맛집을 하나의 관광 동선으로..."
+  },
+  {
+   "title": "[효성중공업 리스크] 잠원동 부동산 취득 결정… 입찰담합 소송·안전관...",
+   "press": "newsclaim.co.kr",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085480",
+   "naver": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085480",
+   "at": "2026-12-04T13:56+09:00",
+   "summary": "효성중공업은 한국전력공사의 입찰참가자격 제한 처분에 대해서도 지난해 법원에서 집행정지 결정을 받았다. ◇ 부산·대구 자체사업 추진… 책임준공 약정 33건 4일 금융감독원 전자공시시스템에 따르면..."
+  },
+  {
+   "title": "[HD현대일렉트릭 리스크] 한전 입찰 담합 소송 이어 하청노동자 추락사",
+   "press": "newsclaim.co.kr",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085481",
+   "naver": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085481",
+   "at": "2026-12-04T13:56+09:00",
+   "summary": "HD현대일렉트릭(대표이사 김영기)이 한국전력공사 발주 입찰 담합 관련 행정·민사소송을 이어가는 가운데 변압기 신공장 공사현장에서 하청노동자 사망사고가 발생했다. 한전 입찰참가자격 제한처분 취소소송은..."
+  },
+  {
+   "title": "인천 부평동 아파트 지하실서 전기설비 폭발...3명 부상",
+   "press": "kihoilbo.co.kr",
+   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043119",
+   "naver": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043119",
+   "at": "2026-12-04T13:52+09:00",
+   "summary": "또 아파트에는 5시간가량 정전도 발생해 한국전력공사가 복구에 나섰다. 불은 아파트 관리사무소 직원이 신고 8분 만에 소화기로 자체 진화했다. 폭발은 아파트 자체 전기설비 전력 계량용 변성기에서 발생한 것으로..."
+  },
   {
    "title": "[Who Is ?] 정승일 SK이노베이션 총괄사장",
    "press": "businesspost.co.kr",
